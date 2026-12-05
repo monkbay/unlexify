@@ -18,7 +18,8 @@ It is for messages where you are writing from a feeling and the reader wants a p
 - **Rewrites in your voice.** Short, plain, in the language you text in. It should sound like you on a calm day.
 - **Finds holes in the reasoning.** Labels in place of what happened, "always" and "never", a conclusion bigger than the example, several topics at once, an apology that erases your point, a promise with no way to check it.
 - **Keeps you on one topic** until it has an outcome, and parks the rest so nothing is lost.
-- **Teaches as it goes.** Each rewrite names one habit to practise. After its questions it asks you to write the next version yourself and checks it, so over time you need it less.
+- **Teaches as it goes.** Each rewrite names one habit to practise. After its questions you can write the next version yourself and it checks it, or say "draft it". Over time you need it less.
+- **Tells you when to leave it alone.** If your message already works, it says "Send it as it is".
 - **Helps you step back.** If the draft is heated, it first asks what happened in facts only, and how a neutral person who wants the best for both of you would describe it.
 
 ## What it will not do
@@ -85,7 +86,7 @@ Three tips:
 
 1. Paste the raw version. It works better with what you really think than with a cleaned-up draft.
 2. Answer its questions honestly, in one sentence each.
-3. Read the "one thing to practise" line and try it on your next message before you ask Unlexify.
+3. Read the "Practise" line and try it on your next message before you ask Unlexify.
 
 ## Check it yourself
 
