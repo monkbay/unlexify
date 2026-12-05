@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "unlexify",
+  "owner": {
+    "name": "monkbay",
+    "url": "https://github.com/monkbay"
+  },
+  "description": "Install Unlexify as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "unlexify",
+      "source": "./",
+      "description": "Communication coach: say what you mean to a logical, solution-minded reader so it gets understood.",
+      "license": "MIT",
+      "keywords": ["writing", "communication", "coaching", "relationships", "clarity"]
+    }
+  ]
+}

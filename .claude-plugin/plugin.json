@@ -1,0 +1,14 @@
+{
+  "name": "unlexify",
+  "description": "Communication coach: say what you mean to a logical, solution-minded reader so it gets understood.",
+  "version": "1.0.0",
+  "author": {
+    "name": "monkbay",
+    "url": "https://github.com/monkbay"
+  },
+  "homepage": "https://github.com/monkbay/unlexify",
+  "repository": "https://github.com/monkbay/unlexify",
+  "license": "MIT",
+  "keywords": ["writing", "communication", "coaching", "relationships", "clarity"],
+  "skills": ["./"]
+}
